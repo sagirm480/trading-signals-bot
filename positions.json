@@ -1,1 +1,13 @@
-{}
+{
+  "LLY": {
+    "ticker": "LLY",
+    "entry_date": "2026-11-20",
+    "entry_price": 1345.175,
+    "stop": 1281.7951,
+    "target": 1471.9349,
+    "atr": 42.2533,
+    "shares": 0.3156,
+    "position_value": 424.48,
+    "risk_dollars": 20.0
+  }
+}
