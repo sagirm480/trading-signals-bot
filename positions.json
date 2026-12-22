@@ -9,16 +9,5 @@
     "shares": 0.3156,
     "position_value": 424.48,
     "risk_dollars": 20.0
-  },
-  "SNPS": {
-    "ticker": "SNPS",
-    "entry_date": "2026-12-17",
-    "entry_price": 473.52,
-    "stop": 442.5692,
-    "target": 535.4215,
-    "atr": 20.6339,
-    "shares": 0.6462,
-    "position_value": 305.98,
-    "risk_dollars": 20.0
   }
 }
